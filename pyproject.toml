@@ -1,0 +1,11 @@
+[tool.ruff]
+line-length = 110
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]   # long lines are fine in the dense feature/metric code
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pkl binary
+*.joblib binary
+*.gz binary
+*.zip binary
